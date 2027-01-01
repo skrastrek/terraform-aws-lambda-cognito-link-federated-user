@@ -5,9 +5,9 @@
   "main": "src/index.ts",
   "dependencies": {},
   "devDependencies": {
-    "@types/aws-lambda": "^8.10.164",
-    "@types/node": "^26.6.11",
-    "@aws-sdk/client-cognito-identity-provider": "^3.1179.0",
+    "@types/aws-lambda": "^8.10.166",
+    "@types/node": "^26.6.12",
+    "@aws-sdk/client-cognito-identity-provider": "^3.1198.0",
     "esbuild": "^0.28.2"
   },
   "scripts": {
